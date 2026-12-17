@@ -1,0 +1,230 @@
+
+/* ===== ADMIN ISSUE MANAGEMENT ===== */
+
+.admin-issues {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.admin-issues h2 {
+  margin-bottom: 8px;
+  color: #1e3a8a;
+  font-size: 25px;
+}
+
+.admin-issues > p {
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Issue Summary Cards */
+.issue-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.issue-stat-card {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  transition: 0.25s ease;
+}
+
+.issue-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.10);
+}
+
+.issue-stat-card h3 {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.issue-stat-card h2 {
+  color: #2563eb;
+  font-size: 32px;
+}
+
+/* Issue Table and Details */
+.issue-table-container,
+.issue-details {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+}
+
+.issue-table-container {
+  overflow-x: auto;
+}
+
+.issue-table-container h3,
+.issue-details h3 {
+  margin-bottom: 22px;
+  color: #1e3a8a;
+  font-size: 20px;
+}
+
+/* Issue Table */
+.issue-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.issue-table-container th,
+.issue-table-container td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 14px;
+}
+
+.issue-table-container th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.issue-table-container tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Status */
+.issue-status {
+  font-weight: 700;
+  color: #2563eb;
+}
+
+/* Select and Input Fields */
+.issue-table-container select,
+.issue-details input,
+.issue-details textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.issue-table-container select {
+  min-width: 145px;
+}
+
+.issue-table-container select:focus,
+.issue-details input:focus,
+.issue-details textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Issue Details */
+.issue-details {
+  max-width: 750px;
+}
+
+.issue-details p {
+  margin-bottom: 13px;
+  color: #475569;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.issue-details label {
+  display: block;
+  margin-top: 19px;
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+.issue-details textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Action Buttons */
+.issue-details button,
+.issue-table-container button {
+  border: none;
+  padding: 11px 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  margin-top: 12px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.view-issue-btn {
+  background: #2563eb;
+}
+
+.view-issue-btn:hover {
+  background: #1d4ed8;
+}
+
+.forward-btn {
+  background: #7c3aed;
+}
+
+.forward-btn:hover {
+  background: #6d28d9;
+}
+
+.save-issue-btn {
+  background: #16a34a;
+}
+
+.save-issue-btn:hover {
+  background: #15803d;
+}
+
+.cancel-issue-btn {
+  background: #64748b;
+}
+
+.cancel-issue-btn:hover {
+  background: #475569;
+}
+
+/* Detail Action Layout */
+.issue-detail-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .issue-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .issue-stat-card,
+  .issue-table-container,
+  .issue-details {
+    padding: 18px;
+  }
+
+  .issue-detail-actions {
+    flex-direction: column;
+  }
+
+  .issue-detail-actions button {
+    width: 100%;
+  }
+}

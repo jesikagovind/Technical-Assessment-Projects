@@ -1,0 +1,187 @@
+
+/* =====================================
+   LOGIN PAGE - MODERN PROFESSIONAL UI
+===================================== */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background:
+    radial-gradient(circle at top left, #bfdbfe, transparent 40%),
+    radial-gradient(circle at bottom right, #bae6fd, transparent 40%),
+    linear-gradient(135deg, #eff6ff, #dbeafe);
+}
+
+/* Login Card */
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(30, 58, 138, 0.13);
+  animation: loginAppear 0.6s ease;
+}
+
+@keyframes loginAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading */
+
+.login-card h1 {
+  font-size: 27px;
+  text-align: center;
+  font-weight: 750;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.login-card p {
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* Form */
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  font-size: 14px;
+  font-weight: 650;
+  color: #334155;
+  margin-top: 17px;
+  margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+.login-card input,
+.login-card select {
+  width: 100%;
+  padding: 13px 15px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 14px;
+  color: #1e293b;
+  transition: all 0.25s ease;
+}
+
+.login-card input:focus,
+.login-card select:focus {
+  background: white;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  outline: none;
+}
+
+/* Login Button */
+
+.login-card button {
+  margin-top: 30px;
+  padding: 14px;
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(37, 99, 235, 0.2);
+  transition: all 0.25s ease;
+}
+
+.login-card button:hover {
+  background: linear-gradient(135deg, #1e3a8a, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.28);
+}
+
+.login-card button:active {
+  transform: translateY(0);
+}
+
+/* =====================================
+   DASHBOARD
+===================================== */
+
+.dashboard-container {
+  min-height: 100vh;
+  padding: 50px;
+  background: #f1f5f9;
+  text-align: center;
+}
+
+.dashboard-container h1 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-weight: 750;
+}
+
+.dashboard-container p {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #64748b;
+}
+
+.dashboard-container button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.dashboard-container button:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 16px;
+  }
+
+  .login-card {
+    padding: 28px 23px;
+    border-radius: 15px;
+  }
+
+  .login-card h1 {
+    font-size: 23px;
+  }
+
+  .dashboard-container {
+    padding: 25px 15px;
+  }
+}

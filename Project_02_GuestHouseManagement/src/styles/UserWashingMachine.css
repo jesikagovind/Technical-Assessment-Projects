@@ -1,0 +1,136 @@
+
+/* ===== USER WASHING MACHINE ===== */
+
+.washing-container {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.washing-container h2 {
+  color: #1e3a8a;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.washing-container > p {
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Machine and History Cards */
+.washing-card,
+.washing-history {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  margin-bottom: 28px;
+}
+
+.washing-card h3,
+.washing-history h3 {
+  color: #1e3a8a;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.washing-card p {
+  margin-bottom: 16px;
+  color: #475569;
+  font-size: 15px;
+}
+
+/* Machine Status */
+.machine-status {
+  display: inline-block;
+  margin-left: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.machine-status.available {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.machine-status.in-use {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+/* Start and Release Buttons */
+.washing-card button {
+  padding: 11px 20px;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 10px;
+  transition: 0.2s ease;
+}
+
+.washing-card button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.washing-card .release-button {
+  background: #dc2626;
+}
+
+.washing-card .release-button:hover {
+  background: #b91c1c;
+}
+
+.washing-card button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Usage History Table */
+.washing-history {
+  overflow-x: auto;
+}
+
+.washing-history table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+}
+
+.washing-history th,
+.washing-history td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 14px;
+}
+
+.washing-history th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.washing-history tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .washing-card,
+  .washing-history {
+    padding: 18px;
+  }
+
+  .washing-card button {
+    margin-bottom: 10px;
+  }
+}

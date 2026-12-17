@@ -1,0 +1,213 @@
+
+/* ===== ADMIN BED MANAGEMENT ===== */
+
+.admin-bed-container {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.admin-bed-container > h2 {
+  color: #1e3a8a;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.admin-bed-container > p {
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Bed Summary */
+.admin-bed-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.admin-bed-summary-card,
+.admin-bed-form-card,
+.admin-bed-list {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  margin-bottom: 25px;
+}
+
+.admin-bed-summary-card {
+  transition: 0.25s ease;
+}
+
+.admin-bed-summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.10);
+}
+
+.admin-bed-summary-card h3 {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.admin-bed-summary-card h2 {
+  font-size: 32px;
+  color: #2563eb;
+}
+
+.bed-available {
+  color: #16a34a !important;
+}
+
+.bed-occupied {
+  color: #dc2626 !important;
+}
+
+/* Form and List Headings */
+.admin-bed-form-card h3,
+.admin-bed-list h3 {
+  color: #1e3a8a;
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+/* Add/Edit Bed Form */
+.admin-bed-form-card label {
+  display: block;
+  margin: 16px 0 9px;
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+.admin-bed-form-card input,
+.admin-bed-form-card select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.admin-bed-form-card input:focus,
+.admin-bed-form-card select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Form Buttons */
+.admin-bed-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.admin-bed-form-actions button,
+.admin-bed-actions button {
+  padding: 10px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.admin-bed-form-actions button:hover {
+  background: #1d4ed8;
+}
+
+.admin-bed-form-actions .cancel-bed-button {
+  background: #64748b;
+}
+
+.admin-bed-form-actions .cancel-bed-button:hover {
+  background: #475569;
+}
+
+/* Bed Table */
+.admin-bed-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-bed-list table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.admin-bed-list th,
+.admin-bed-list td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 14px;
+}
+
+.admin-bed-list th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.admin-bed-list tbody tr:hover {
+  background: #f8fafc;
+}
+
+.admin-bed-list td select {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+  outline: none;
+}
+
+/* Bed Status */
+.admin-bed-status {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.admin-bed-status.available {
+  color: #15803d;
+}
+
+.admin-bed-status.occupied {
+  color: #dc2626;
+}
+
+/* Edit and Delete Actions */
+.admin-bed-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.admin-bed-actions .delete-bed-button {
+  background: #dc2626;
+}
+
+.admin-bed-actions .delete-bed-button:hover {
+  background: #b91c1c;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .admin-bed-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-bed-summary-card,
+  .admin-bed-form-card,
+  .admin-bed-list {
+    padding: 18px;
+  }
+}

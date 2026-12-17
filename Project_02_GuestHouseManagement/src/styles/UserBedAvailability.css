@@ -1,0 +1,130 @@
+
+/* ===== USER BED AVAILABILITY ===== */
+
+.bed-container {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.bed-container > h2 {
+  color: #1e3a8a;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.bed-container > p {
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Summary Cards */
+.bed-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 35px;
+}
+
+.bed-summary-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  transition: 0.25s ease;
+}
+
+.bed-summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.10);
+}
+
+.bed-summary-card h3 {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.bed-summary-card h2 {
+  font-size: 32px;
+  color: #2563eb;
+}
+
+.available-text {
+  color: #16a34a !important;
+}
+
+.occupied-text {
+  color: #dc2626 !important;
+}
+
+/* Individual Bed Cards */
+.bed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 22px;
+}
+
+.bed-card {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  transition: 0.25s ease;
+}
+
+.bed-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.10);
+}
+
+.bed-card h3 {
+  color: #1e3a8a;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.bed-card p {
+  color: #64748b;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+/* Bed Status */
+.bed-status {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.bed-status.available {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.bed-status.occupied {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .bed-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .bed-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .bed-summary-card,
+  .bed-card {
+    padding: 20px;
+  }
+}

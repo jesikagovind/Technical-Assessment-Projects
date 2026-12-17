@@ -1,0 +1,151 @@
+
+/* ===== USER CLEANING SCHEDULE ===== */
+
+.user-cleaning-container {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.user-cleaning-container h2 {
+  margin-bottom: 8px;
+  color: #1e3a8a;
+  font-size: 25px;
+}
+
+.user-cleaning-container > p {
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Task Grid */
+.user-cleaning-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+/* Task Cards */
+.user-cleaning-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  transition: 0.25s ease;
+}
+
+.user-cleaning-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.10);
+}
+
+.user-cleaning-card h3 {
+  margin-bottom: 18px;
+  color: #1e3a8a;
+  font-size: 19px;
+}
+
+.user-cleaning-card p {
+  margin-bottom: 13px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Upload Label */
+.user-cleaning-card label {
+  display: block;
+  margin: 20px 0 9px;
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+.user-cleaning-card input {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+/* Buttons */
+.user-cleaning-card button {
+  padding: 11px 18px;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.user-cleaning-card button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.user-cleaning-card button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Task Status */
+.task-status {
+  display: inline-block;
+  margin-left: 8px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.task-status.pending {
+  color: #b45309;
+  background: #fef3c7;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.task-status.completed {
+  color: #15803d;
+  background: #dcfce7;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+/* Completion Proof */
+.cleaning-proof-image {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 14px 0;
+  border: 1px solid #e2e8f0;
+}
+
+/* Completed Message */
+.completed-message {
+  color: #15803d;
+  font-weight: 600;
+  margin-top: 15px;
+  padding: 10px;
+  background: #f0fdf4;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .user-cleaning-card {
+    padding: 18px;
+  }
+
+  .user-cleaning-list {
+    grid-template-columns: 1fr;
+  }
+}

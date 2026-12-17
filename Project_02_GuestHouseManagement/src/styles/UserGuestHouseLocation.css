@@ -1,0 +1,70 @@
+
+.location-container {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.location-container h2 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.location-container > p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.location-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.location-card h3 {
+  color: #1e40af;
+  margin-bottom: 12px;
+}
+
+.location-card p {
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.map-button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.map-button:hover {
+  background: #1d4ed8;
+}
+
+.location-map {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.location-map iframe {
+  display: block;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .location-card {
+    padding: 16px;
+  }
+
+  .location-map iframe {
+    height: 300px;
+  }
+}

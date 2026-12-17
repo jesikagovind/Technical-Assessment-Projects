@@ -1,0 +1,194 @@
+
+/* ===== KITCHEN CLEANING MANAGEMENT ===== */
+
+.cleaning-container {
+  width: 100%;
+  padding: 10px 0;
+  color: #1e293b;
+}
+
+.cleaning-container > h2 {
+  color: #1e3a8a;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.cleaning-container > p {
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Form and Table Cards */
+.cleaning-form-card,
+.cleaning-table-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 15px;
+  margin-bottom: 28px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+}
+
+.cleaning-form-card h3,
+.cleaning-table-card h3 {
+  margin-bottom: 22px;
+  color: #1e3a8a;
+  font-size: 20px;
+}
+
+/* Form Layout */
+.cleaning-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cleaning-form-grid label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+.cleaning-form-grid input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.cleaning-form-grid input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Form Buttons */
+.cleaning-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.cleaning-form-actions button,
+.edit-button,
+.delete-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.cleaning-form-actions button {
+  color: white;
+  background: #2563eb;
+}
+
+.cleaning-form-actions button:hover {
+  background: #1d4ed8;
+}
+
+.cleaning-form-actions .cancel-button {
+  background: #64748b;
+}
+
+.cleaning-form-actions .cancel-button:hover {
+  background: #475569;
+}
+
+/* Schedule Table */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+.cleaning-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.cleaning-table th,
+.cleaning-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 14px;
+}
+
+.cleaning-table th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.cleaning-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Status Dropdown */
+.status-select {
+  padding: 8px 10px;
+  border-radius: 7px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  font-weight: 600;
+  outline: none;
+}
+
+.status-select:focus {
+  border-color: #2563eb;
+}
+
+.status-select.pending {
+  color: #b45309;
+  background: #fffbeb;
+}
+
+.status-select.completed {
+  color: #15803d;
+  background: #f0fdf4;
+}
+
+/* Edit and Delete */
+.edit-button {
+  margin-right: 7px;
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.edit-button:hover {
+  background: #bfdbfe;
+}
+
+.delete-button {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.delete-button:hover {
+  background: #fecaca;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+  .cleaning-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cleaning-form-card,
+  .cleaning-table-card {
+    padding: 18px;
+  }
+
+  .cleaning-form-actions {
+    flex-wrap: wrap;
+  }
+}

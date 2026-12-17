@@ -1,0 +1,147 @@
+
+/* ===== ADMIN WASHING MACHINE ===== */
+
+.admin-washing-container {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.admin-washing-container h2 {
+  color: #1e3a8a;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.admin-washing-container > p {
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Machine and History Cards */
+.admin-machine-card,
+.admin-machine-history {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  margin-bottom: 28px;
+}
+
+.admin-machine-card h3,
+.admin-machine-history h3 {
+  color: #1e3a8a;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.admin-machine-card p {
+  margin-bottom: 16px;
+  color: #475569;
+  font-size: 15px;
+}
+
+/* Machine Status */
+.admin-machine-status {
+  display: inline-block;
+  margin-left: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.admin-machine-status.available {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.admin-machine-status.in-use {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+/* Machine Action Buttons */
+.admin-machine-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.admin-machine-actions button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.admin-start-button {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+}
+
+.admin-start-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.admin-release-button {
+  background: #dc2626;
+}
+
+.admin-release-button:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+.admin-machine-actions button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Usage History Table */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-machine-history table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+}
+
+.admin-machine-history th,
+.admin-machine-history td {
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 14px;
+}
+
+.admin-machine-history th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.admin-machine-history tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .admin-machine-card,
+  .admin-machine-history {
+    padding: 18px;
+  }
+
+  .admin-machine-actions button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,222 @@
+
+/* ===== USER MANAGEMENT PAGE ===== */
+
+.user-management {
+  padding: 30px;
+  background: #f1f5f9;
+  min-height: 100vh;
+}
+
+.user-page-header {
+  margin-bottom: 28px;
+}
+
+.user-page-header h1 {
+  color: #1e3a8a;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.user-page-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* Form and List Cards */
+.user-form-card,
+.user-list-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 15px;
+  margin-bottom: 28px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+}
+
+.user-form-card h2,
+.user-list-card h2 {
+  margin-bottom: 22px;
+  color: #1e3a8a;
+  font-size: 21px;
+}
+
+/* Form Layout */
+.user-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.user-form-grid input,
+.user-search {
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  width: 100%;
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.user-form-grid input:focus,
+.user-search:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Form Buttons */
+.user-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.user-form-actions button,
+.edit-btn,
+.toggle-btn,
+.delete-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.user-form-actions button {
+  background: #2563eb;
+  color: white;
+}
+
+.user-form-actions button:hover {
+  background: #1d4ed8;
+}
+
+.user-form-actions .cancel-btn {
+  background: #64748b;
+  color: white;
+}
+
+.user-form-actions .cancel-btn:hover {
+  background: #475569;
+}
+
+/* Search */
+.user-search {
+  max-width: 420px;
+  margin-bottom: 22px;
+}
+
+/* Employee Table */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+.user-list-card table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+.user-list-card th,
+.user-list-card td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.user-list-card th {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.user-list-card tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* Status Labels */
+.active-status,
+.inactive-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.active-status {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.inactive-status {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.edit-btn {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.edit-btn:hover {
+  background: #bfdbfe;
+}
+
+.toggle-btn {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.toggle-btn:hover {
+  background: #fde68a;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.delete-btn:hover {
+  background: #fecaca;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .user-management {
+    padding: 18px;
+  }
+
+  .user-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-form-card,
+  .user-list-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .user-page-header h1 {
+    font-size: 23px;
+  }
+
+  .user-form-actions {
+    flex-direction: column;
+  }
+
+  .user-form-actions button {
+    width: 100%;
+  }
+}

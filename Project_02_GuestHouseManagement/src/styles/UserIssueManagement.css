@@ -1,0 +1,163 @@
+
+/* ===== USER ISSUE MANAGEMENT ===== */
+
+.issue-container {
+  width: 100%;
+  padding: 10px 0;
+}
+
+.issue-container h2 {
+  color: #1e3a8a;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.issue-container > p {
+  color: #64748b;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Form and History Cards */
+.issue-form-card,
+.issue-history {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  margin-bottom: 25px;
+}
+
+.issue-form-card h3,
+.issue-history h3 {
+  color: #1e3a8a;
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+/* Form Labels */
+.issue-form-card form label {
+  display: block;
+  margin: 17px 0 9px;
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+/* Form Inputs */
+.issue-form-card input,
+.issue-form-card select,
+.issue-form-card textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #334155;
+  background: #ffffff;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.issue-form-card input:focus,
+.issue-form-card select:focus,
+.issue-form-card textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.issue-form-card textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+/* Submit Button */
+.issue-form-card button {
+  margin-top: 22px;
+  padding: 12px 22px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.issue-form-card button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* Uploaded Photo Preview */
+.issue-photo-preview,
+.issue-history-photo {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 14px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Issue History */
+.issue-history-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 17px;
+  transition: 0.2s ease;
+}
+
+.issue-history-card:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 4px 12px rgba(30, 64, 175, 0.06);
+}
+
+.issue-history-card h4 {
+  color: #1e40af;
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+
+.issue-history-card p {
+  margin-bottom: 11px;
+  color: #475569;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* Issue Status */
+.issue-status {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 5px 11px;
+  border-radius: 20px;
+  background: #fef3c7;
+  color: #b45309;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .issue-form-card,
+  .issue-history {
+    padding: 18px;
+  }
+
+  .issue-history-card {
+    padding: 16px;
+  }
+
+  .issue-photo-preview,
+  .issue-history-photo {
+    max-width: 100%;
+  }
+}
